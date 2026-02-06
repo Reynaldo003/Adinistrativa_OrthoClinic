@@ -80,7 +80,7 @@ export default function BodyPainMap({
                     <div>
                         <div className="text-sm font-extrabold text-[color:var(--text)]">Mapa corporal</div>
                         <div className="text-xs text-[color:var(--muted2)]">
-                            Marca dolor en 2D o visualiza el cuerpo en 3D.
+                            Marca dolor en el cuerpo.
                         </div>
                     </div>
 
