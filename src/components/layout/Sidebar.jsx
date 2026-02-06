@@ -9,7 +9,7 @@ import {
 import { cn } from "@/utils/cn";
 
 import logo from "/logo.png";
-import MiniCalendar from "@/pages/agenda/MiniCalendar";
+import MiniCalendar from "@/pages/Agenda/MiniCalendar";
 import { useUI } from "@/app/ui";
 
 const items = [
